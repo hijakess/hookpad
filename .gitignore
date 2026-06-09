@@ -1,0 +1,23 @@
+# Environment
+.env
+.env.local
+
+# Wallets (private keys!)
+deployer.json
+treasury.json
+
+# Foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
